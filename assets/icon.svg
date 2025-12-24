@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e40af"/>
+      <stop offset="100%" style="stop-color:#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="256" height="256" rx="48" fill="url(#bg)"/>
+
+  <!-- Chart lines -->
+  <path d="M40 180 L80 140 L120 160 L160 100 L200 120 L216 80"
+        stroke="#22c55e" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Arrow up -->
+  <path d="M200 100 L216 80 L220 100"
+        stroke="#22c55e" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Bell icon -->
+  <circle cx="200" cy="56" r="32" fill="#fbbf24"/>
+  <path d="M200 40 L200 36 M184 56 C184 44 192 36 200 36 C208 36 216 44 216 56 L216 64 L184 64 L184 56 M196 68 L204 68 C204 72 200 76 200 76 C200 76 196 72 196 68"
+        stroke="#1e40af" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>
